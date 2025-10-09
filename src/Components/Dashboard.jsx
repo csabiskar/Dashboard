@@ -19,7 +19,7 @@ const Dashboard = () => {
       <div className="flex-1 overflow-y-auto max-h-screen">
         <Header />
 
-        <main className="p-4 sm:p-6 lg:p-8 space-y-6">
+        <main className="p-4 sm:p-6 lg:p-8 space-y-6 bg-black">
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
             <ProfitCard />
             <SalesReport />
